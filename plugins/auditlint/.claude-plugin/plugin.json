@@ -1,0 +1,23 @@
+{
+  "name": "auditlint",
+  "description": "Design-integrity review for paired and independently sampled comparisons. Includes a file-save reviewer that runs without being asked, with 2 coordinating subagents.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Cindy Steward",
+    "url": "https://github.com/cindysteward"
+  },
+  "license": "MIT",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ${CLAUDE_PLUGIN_ROOT}/scripts/auto_review.py"
+          }
+        ]
+      }
+    ]
+  }
+}

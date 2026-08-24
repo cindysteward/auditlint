@@ -1,0 +1,15 @@
+{
+  "name": "auditlint",
+  "owner": {
+    "name": "Cindy Steward",
+    "url": "https://github.com/cindysteward"
+  },
+  "description": "Design-integrity review for paired and independently sampled comparisons, with a file-save reviewer and coordinating subagents.",
+  "plugins": [
+    {
+      "name": "auditlint",
+      "source": "./plugins/auditlint",
+      "description": "Checks statistical test selection, multiple-comparison correction, and fit/eval leakage in comparison code, cross-referenced against the written claims made from it."
+    }
+  ]
+}

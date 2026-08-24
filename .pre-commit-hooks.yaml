@@ -1,0 +1,7 @@
+- id: auditlint
+  name: auditlint
+  description: Static analysis for paired and independently sampled statistical comparisons
+  entry: auditlint
+  language: python
+  types: [python]
+  require_serial: true
